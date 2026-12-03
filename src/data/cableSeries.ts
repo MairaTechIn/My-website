@@ -121,6 +121,8 @@ export const cableSeries = [
         "Premium golf design cables engineered for faster charging, reliable data transfer, and enhanced durability.",
 
     startingPrice: 57,
+    
+    
 
     variants: [
 
@@ -137,11 +139,9 @@ export const cableSeries = [
             name: "White",
             value: "#ffffff"
             },
-            {
-            name: "Red",
-            value: "#ff0000"
-            },
+            
         ],
+    buynow: "https://amzn.in/d/08AckXDr",
     image: [
         "/images/products/USBTOCCOrrect.png",
         "/images/products/golfredusbtoc.png",
@@ -162,11 +162,9 @@ export const cableSeries = [
                 name: "White",
                 value: "#ffffff"
             },
-            {
-            name: "Red",
-            value: "#ff0000"
-            },
+            
         ],
+        buynow: "https://amzn.in/d/0f1deeU3",
         image: [
             "/images/products/USBtoIPcorrect.png",
             "/images/products/golfredusbtoip.png",
@@ -269,6 +267,7 @@ export const cableSeries = [
             value: "#ffffff"
             }
         ],
+    buynow: "https://amzn.in/d/07sRbHmy",
     image: ["/images/products/CtoCtypeCorrect.png"],       
     price: 61
     },
@@ -287,6 +286,7 @@ export const cableSeries = [
                 value: "#ffffff"
             }
         ],
+        buynow: "https://amzn.in/d/0feQKFu5",
         image: ["/images/products/CtoIphonecorrect.png"],
         price: 61
     }
