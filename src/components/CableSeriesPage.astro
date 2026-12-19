@@ -4,6 +4,8 @@
 
 import ContactModal from "../components/ContactModal.astro";
 
+import RazorpayButton from "../components/RazorpayButton.astro";
+
 interface Color {
   name: string;
   value: string;
@@ -31,6 +33,7 @@ interface Variant {
   image: string[];
   price: number;
   buynow: string;
+  razorpayButtonId?: string;
 }
 
 interface Pricing {
@@ -221,31 +224,20 @@ const chargingSpecs =
               </div>
 
             </div>
+            <!-- Product Price -->
 
-            <!-- Buy Now Button -->
+            <div class="mt-6">
+              <p class="text-sm text-gray-500">Price</p>
+              <p class="text-2xl font-bold text-black">
+                ₹{item.price}
+              </p>
+            </div>
 
-            <a
-              href={item.buynow}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="mt-8 flex w-full items-center justify-center gap-2 rounded-xl bg-black px-6 py-4 text-base font-semibold text-white transition duration-300 hover:bg-gray-800 hover:shadow-lg"
-            >
-              Buy Now
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="h-5 w-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M7 17L17 7M7 7h10v10"
-                />
-              </svg>
-            </a>
+           
+
+            <div class="mt-8 w-full">
+              <RazorpayButton buttonId={item.razorpayButtonId} />
+          </div>
 
           </div>
 

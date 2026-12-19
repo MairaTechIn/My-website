@@ -141,12 +141,14 @@ export const cableSeries = [
             },
             
         ],
+    price: 249,
+    razorpayButtonId: "pl_UDpzKVXDUc7MEe",
     buynow: "https://amzn.in/d/08AckXDr",
     image: [
         "/images/products/USBTOCCOrrect.png",
         "/images/products/golfredusbtoc.png",
     ],       
-    price: 57
+    
     },
 
     {
@@ -164,12 +166,14 @@ export const cableSeries = [
             },
             
         ],
+        price: 249,
+        razorpayButtonId: "pl_UDq10yJP9dJYhP",
         buynow: "https://amzn.in/d/0f1deeU3",
         image: [
             "/images/products/USBtoIPcorrect.png",
             "/images/products/golfredusbtoip.png",
         ],
-        price: 57
+        
     }
 
 ],
@@ -267,9 +271,11 @@ export const cableSeries = [
             value: "#ffffff"
             }
         ],
+    
+    razorpayButtonId: "pl_UDoxppuPmuHvhk",
     buynow: "https://amzn.in/d/07sRbHmy",
     image: ["/images/products/CtoCtypeCorrect.png"],       
-    price: 61
+    price: 299
     },
 
     {
@@ -286,9 +292,10 @@ export const cableSeries = [
                 value: "#ffffff"
             }
         ],
+        razorpayButtonId: "pl_UDptbe3cM0F0bc",
         buynow: "https://amzn.in/d/0feQKFu5",
         image: ["/images/products/CtoIphonecorrect.png"],
-        price: 61
+        price: 299
     }
 
 ],

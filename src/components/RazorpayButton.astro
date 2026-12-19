@@ -1,0 +1,13 @@
+---
+const { buttonId } = Astro.props;
+---
+
+<div class="razorpay-button w-full">
+    <form>
+        <script
+            src="https://checkout.razorpay.com/v1/payment-button.js"
+            data-payment_button_id={buttonId}
+            async
+        ></script>
+    </form>
+</div>
