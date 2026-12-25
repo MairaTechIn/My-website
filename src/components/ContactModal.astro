@@ -1,184 +1,114 @@
 ---
+const phone = "919996783717";
+
+const links = [
+  { label: "Call", detail: "+91 99967 83717", icon: "call", href: `tel:+${phone}` },
+  { label: "Email", detail: "mairatechindustry@gmail.com", icon: "email", href: "mailto:mairatechindustry@gmail.com" },
+  { label: "Factory location", detail: "Open in Google Maps", icon: "maps", href: "https://maps.app.goo.gl/tHbfFRUH59G1iYJZA" },
+  { label: "Instagram", detail: "@mairatechindustry", icon: "instagram", href: "https://instagram.com/mairatechindustry" },
+  { label: "Facebook", detail: "Follow our page", icon: "facebook", href: "https://www.facebook.com/share/1Bf3iYRNWa/" },
+];
+
+const field =
+  "mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-base focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200";
 ---
+
 <dialog
   id="contactModal"
-  class="backdrop:bg-black/60 rounded-3xl p-0 border-0 w-[95%] max-w-5xl"
+  aria-labelledby="contactTitle"
+  class="m-auto w-[95%] max-w-4xl rounded-3xl border-0 bg-white p-0 text-slate-900 backdrop:bg-slate-950/70 backdrop:backdrop-blur-sm"
 >
-
-  <div class="relative bg-white rounded-3xl overflow-hidden">
-
+  <div class="relative grid md:grid-cols-5">
     <button
-      onclick="document.getElementById('contactModal').close()"
-      class="absolute right-5 top-5 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white shadow hover:bg-gray-100"
-    >
-      ✕
-    </button>
+      type="button"
+      data-close
+      aria-label="Close"
+      class="absolute right-4 top-4 z-10 h-10 w-10 rounded-full bg-slate-100 hover:bg-slate-200"
+    >✕</button>
 
-    <section class="bg-black px-8 py-16 text-center text-white md:px-12">
+    <div class="order-2 bg-slate-950 p-8 text-white md:order-1 md:col-span-2">
+      <p class="text-lg font-semibold">Prefer to reach us directly?</p>
+      <ul class="mt-6 space-y-2">
+        {links.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              target={link.href.startsWith("http") ? "_blank" : undefined}
+              rel="noopener noreferrer"
+              class="flex items-center gap-4 rounded-xl p-3 transition hover:bg-slate-800"
+            >
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white">
+                <img src={`/images/sociallogos/${link.icon}.png`} alt="" class="h-6 w-6 object-contain" />
+              </span>
+              <span class="min-w-0">
+                <span class="block font-medium">{link.label}</span>
+                <span class="block break-all text-sm text-slate-400">{link.detail}</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
 
-      <h2 class="text-4xl font-bold md:text-5xl">
-        Ready to Work With Maira Tech?
-      </h2>
-
-      <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-300">
-        Whether you need OEM manufacturing, bulk orders, or custom electronic
-        solutions, our team is ready to help.
-      </p>
-
-      <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-
-        <a
-          href="tel:+919996783717"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-            src="/images/sociallogos/call.png"
-            alt="Phone"
-            class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            Call Now
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600">
-            +91 99967 83717
-          </p>
-        </a>
-
-
-
-
-        <!-- WhatsApp -->
-        <a
-          href="https://wa.me/919996783717"
-          target="_blank"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-           src="/images/sociallogos/whatsapp.png"
-           alt="WhatsApp"
-           class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            WhatsApp
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600">
-            +91 99967 83717
-          </p>
-        </a>
-        
-        <a
-          href="https://maps.app.goo.gl/tHbfFRUH59G1iYJZA"
-          target="_blank"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-            src="/images/sociallogos/maps.png"
-            alt="Location"
-            class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            Factory Location
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600">
-            Open in Google Maps
-          </p>
-        </a>
-        <!-- Instagram -->
-        <a
-          href="https://instagram.com/mairatechindustry"
-          target="_blank"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-           src="/images/sociallogos/instagram.png"
-           alt="Instagram"
-           class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            Instagram
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600">
-            @mairatechindustry
-          </p>
-        </a>
-
-        <!-- Facebook -->
-        <a
-          href="https://www.facebook.com/share/1Bf3iYRNWa/"
-          target="_blank"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-           src="/images/sociallogos/facebook.png"
-           alt="Facebook"
-           class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            Facebook
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600">
-            Follow Our Page
-          </p>
-        </a>
-
-        <!-- Email -->
-        <a
-          href="mailto:mairatechindustry@gmail.com"
-          class="rounded-2xl bg-white p-6 text-center text-black transition duration-300 hover:-translate-y-1 hover:shadow-xl"
-        >
-          <img
-           src="/images/sociallogos/email.png"
-           alt="Email"
-           class="mx-auto h-10 w-10 object-contain"
-          />
-
-          <h3 class="mt-3 text-lg font-semibold">
-            Email
-          </h3>
-
-          <p class="mt-2 text-sm text-gray-600 break-all">
-            mairatechindustry@gmail.com
-          </p>
-        </a>
-
-
+    <form id="quoteForm" data-phone={phone} class="order-1 space-y-4 p-8 md:order-2 md:col-span-3">
+      <div class="pr-10">
+        <h2 id="contactTitle" class="text-3xl font-bold">Get a quote</h2>
+        <p class="mt-2 text-slate-600">OEM, bulk or custom electronics. Tell us what you need.</p>
       </div>
 
-    </section>
+      <label class="block text-sm font-medium">
+        Your name
+        <input name="name" required autocomplete="name" class={field} />
+      </label>
 
+      
+
+      <label class="block text-sm font-medium">
+        What do you need?
+        <select name="type" class={field}>
+          <option>OEM manufacturing</option>
+          <option>Bulk order</option>
+          <option>Distributorship</option>
+          <option>Something else</option>
+        </select>
+      </label>
+
+      <label class="block text-sm font-medium">
+        Requirement and quantity
+        <textarea name="details" required rows="3" class={field}></textarea>
+      </label>
+
+      <button class="w-full rounded-lg bg-amber-400 py-3 font-semibold hover:bg-amber-300">
+        Continue on WhatsApp
+      </button>
+      <p class="text-center text-sm text-slate-500">Press send in WhatsApp to deliver your enquiry.</p>
+    </form>
   </div>
-
 </dialog>
+
+<style is:global>
+  html:has(#contactModal[open]) { overflow: hidden; }
+</style>
 
 <script>
   const dialog = document.getElementById("contactModal") as HTMLDialogElement;
-
-  function openContactModal() {
-    dialog.showModal();
-  }
-
-  function closeContactModal() {
-    dialog.close();
-  }
+  const form = document.getElementById("quoteForm") as HTMLFormElement;
 
   document.addEventListener("click", (e) => {
-    const target = e.target;
+    const target = e.target as Element;
+    if (target.closest(".open-contact-modal")) dialog.showModal();
+    // Close on the ✕ button or a click on the backdrop
+    if (target === dialog || target.closest("[data-close]")) dialog.close();
+  });
 
-    if (
-      target instanceof HTMLElement &&
-      target.closest(".open-contact-modal")
-    ) {
-      openContactModal();
-    }
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const message = `Hi Maira Tech, I'm ${data.get("name")}.\nEnquiry: ${data.get("type")}\n${data.get("details")}`;
+    window.open(
+      `https://wa.me/${form.dataset.phone}?text=${encodeURIComponent(message)}`,
+      "_blank",
+      "noopener"
+    );
   });
 </script>

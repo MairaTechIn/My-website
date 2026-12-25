@@ -8,30 +8,33 @@ import catalogueUrl from "../../content/downloads/oem-data-cables.pdf?url";
 <Layout title="OEM Data Cables | Maira Tech Industry">
   <Navbar />
 
-  <main class="mx-auto max-w-6xl px-6 py-24">
-    <h1 class="text-5xl font-bold">OEM Data Cables</h1>
-    <p class="mt-6 max-w-3xl text-lg text-gray-600">
-      Download our catalogue or contact us about your OEM requirements.
-    </p>
+  <main class="mx-auto max-w-6xl px-6 py-24 text-center">
+  <h1 class="text-5xl font-bold">OEM Data Cables</h1>
+  <p class="mx-auto mt-6 max-w-3xl text-lg font-bold text-gray-600">
+    Want to build your own brand?
+  </p>
+  <p class="mx-auto mt-4 max-w-3xl text-lg text-gray-600">
+    Check out our OEM data cable catalogue for more information on our products, specifications and pricing.
+  </p>
 
-    <div class="mt-10 flex flex-wrap gap-4">
-      <a
-        href={catalogueUrl}
-        download="Maira-Tech-OEM-Data-Cables.pdf"
-        class="rounded-xl bg-black px-8 py-4 font-semibold text-white"
-      >
-        Download Catalogue (PDF)
-      </a>
-      <button
-        type="button"
-        class="open-contact-modal rounded-xl border border-gray-300 px-8 py-4 font-semibold"
-      >
-        Request a Quote
-      </button>
-    </div>
+  <div class="mt-10 flex flex-wrap justify-center gap-4">
+    <a
+      href={catalogueUrl}
+      download="Maira-Tech-OEM-Data-Cables.pdf"
+      class="rounded-xl bg-black px-8 py-4 font-semibold text-white"
+    >
+      Download Catalogue (PDF)
+    </a>
+    <button
+      type="button"
+      class="open-contact-modal cursor-pointer rounded-xl border border-gray-300 px-8 py-4 font-semibold"
+    >
+      Request a Quote
+    </button>
+  </div>
 
-    <!-- Later: <OemCalculator /> -->
-  </main>
+  <!-- Later: <OemCalculator /> -->
+</main>
 
   <Footer />
 </Layout>

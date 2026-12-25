@@ -1,79 +1,54 @@
-<section id="about" class="py-24">
+---
+const reasons = [
+  {
+    title: "In-house manufacturing",
+    text: "Modern production processes held to strict quality standards, from raw material to finished product.",
+  },
+  {
+    title: "Checked before dispatch",
+    text: "Every product is inspected before it leaves us, so problems are caught here and not at your site.",
+  },
+  {
+    title: "Timely delivery",
+    text: "Efficient production planning to get your order fulfilled on schedule.",
+  },
+  {
+    title: "OEM and custom work",
+    text: "Products made to your specifications, for businesses and brands that need their own.",
+  },
+];
+---
 
-  <div class="mx-auto max-w-6xl px-6">
-
-    <div class="text-center">
-
-      <h2 class="text-5xl font-bold">
-        Why Choose Maira Tech
-      </h2>
-
-      <p class="mt-5 text-lg text-gray-600">
-        Reliable manufacturing backed by quality, innovation and precision.
-      </p>
-
+<section id="about" class="bg-slate-950 py-24 text-white">
+  <div class="mx-auto grid max-w-6xl gap-16 px-6 lg:grid-cols-5">
+    <div class="lg:col-span-2">
+      <div class="lg:sticky lg:top-24">
+        <div class="h-1 w-16 bg-amber-400"></div>
+        <h2 class="mt-6 text-4xl font-bold leading-tight md:text-5xl">
+          Why choose Maira Tech Industry
+        </h2>
+        <p class="mt-5 text-lg text-slate-300">
+          Reliable manufacturing backed by quality, innovation and precision.
+        </p>
+        <a
+          href="#contact"
+          class="mt-8 inline-block rounded-md bg-amber-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-400"
+        >
+          Request a quote
+        </a>
+      </div>
     </div>
 
-    <div class="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-
-      <div class="rounded-2xl border p-8">
-
-        <div class="text-4xl">🏭</div>
-
-        <h3 class="mt-5 text-xl font-semibold">
-          Manufacturing
-        </h3>
-
-        <p class="mt-3 text-gray-600">
-          Modern production with strict quality standards.
-        </p>
-
-      </div>
-
-      <div class="rounded-2xl border p-8">
-
-        <div class="text-4xl">🛡️</div>
-
-        <h3 class="mt-5 text-xl font-semibold">
-          Quality
-        </h3>
-
-        <p class="mt-3 text-gray-600">
-          Every product is inspected before dispatch.
-        </p>
-
-      </div>
-
-      <div class="rounded-2xl border p-8">
-
-        <div class="text-4xl">⚡</div>
-
-        <h3 class="mt-5 text-xl font-semibold">
-          Fast Delivery
-        </h3>
-
-        <p class="mt-3 text-gray-600">
-          Efficient manufacturing and timely fulfillment.
-        </p>
-
-      </div>
-
-      <div class="rounded-2xl border p-8">
-
-        <div class="text-4xl">🤝</div>
-
-        <h3 class="mt-5 text-xl font-semibold">
-          OEM Solutions
-        </h3>
-
-        <p class="mt-3 text-gray-600">
-          Custom manufacturing for businesses and brands.
-        </p>
-
-      </div>
-
-    </div>
-
+    <ol class="grid gap-px overflow-hidden rounded-2xl bg-slate-800 sm:grid-cols-2 lg:col-span-3">
+      {reasons.map((reason, i) => (
+        <li class="group bg-slate-900 p-8 transition-colors hover:bg-slate-800">
+          <span class="font-mono text-5xl font-bold text-slate-700 transition-colors group-hover:text-amber-400" aria-hidden="true">
+            {String(i + 1).padStart(2, "0")}
+          </span>
+          <h3 class="mt-8 text-xl font-semibold">{reason.title}</h3>
+          <p class="mt-3 leading-relaxed text-slate-300">{reason.text}</p>
+        </li>
+      ))}
+    </ol>
   </div>
-
 </section>

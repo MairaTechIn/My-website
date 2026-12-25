@@ -1,34 +1,55 @@
-<footer class="border-t py-12">
+---
+const year = new Date().getFullYear();
 
-  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
+const socials = [
+  { label: "WhatsApp", href: "https://wa.me/919996783717" },
+  { label: "Instagram", href: "https://instagram.com/mairatechindustry" },
+  { label: "Facebook", href: "https://www.facebook.com/share/1Bf3iYRNWa/" },
+];
+---
+
+<footer class="bg-slate-950 text-slate-300">
+  <div class="mx-auto grid max-w-6xl gap-12 px-6 py-16 text-center md:grid-cols-3 md:text-left">
+    <div>
+      <div class="mx-auto h-1 w-12 bg-amber-400 md:mx-0"></div>
+      <h3 class="mt-5 text-xl font-bold text-white">MAIRA TECH INDUSTRY</h3>
+      <p class="mt-3">Precision Manufacturing for Modern Electronics.</p>
+      <button
+        type="button"
+        class="open-contact-modal mt-6 cursor-pointer rounded-lg bg-amber-400 px-6 py-3 font-semibold text-slate-950 hover:bg-amber-300"
+      >
+        Get a Quote
+      </button>
+    </div>
 
     <div>
-
-      <h3 class="text-xl font-bold">
-        MAIRA TECH INDUSTRY
-      </h3>
-
-      <p class="mt-2 text-gray-600">
-        Precision Manufacturing for Modern Electronics.<br>
-        No 9, Bhagat Ram Market, DD Colony, Kurukshetra, Haryana 136118, India<br>
-        Mairatechindustry@gmail.com<br>
-        +91 9996783717<br>
-      </p>
-
+      <h4 class="font-semibold text-white">Contact</h4>
+      <address class="mt-4 space-y-3 not-italic">
+        <a href="https://maps.app.goo.gl/tHbfFRUH59G1iYJZA" target="_blank" rel="noopener noreferrer" class="block hover:text-amber-400">
+          No 9, Bhagat Ram Market, DD Colony,<br />
+          Kurukshetra, Haryana 136118, India
+        </a>
+        <a href="tel:+919996783717" class="block hover:text-amber-400">+91 99967 83717</a>
+        <a href="mailto:mairatechindustry@gmail.com" class="block break-all hover:text-amber-400">mairatechindustry@gmail.com</a>
+      </address>
     </div>
 
-    <div class="text-center md:text-right">
-
-      <p class="text-gray-600">
-        © 2023 Maira Tech Industry.
-      </p>
-
-      <p class="text-gray-500 text-sm mt-1">
-        All Rights Reserved.
-      </p>
-
+    <div>
+      <h4 class="font-semibold text-white">Follow us</h4>
+      <ul class="mt-4 space-y-3">
+        {socials.map((s) => (
+          <li>
+            <a href={s.href} target="_blank" rel="noopener noreferrer" class="hover:text-amber-400">{s.label}</a>
+          </li>
+        ))}
+      </ul>
     </div>
-
   </div>
 
+  <div class="border-t border-slate-800">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-6 py-6 text-sm text-slate-400 md:flex-row">
+      <p>© 2023–{year} Maira Tech Industry. All Rights Reserved.</p>
+      <p>GSTIN: <span class="font-mono text-slate-200">06CYDPP5973N1ZN</span></p>
+    </div>
+  </div>
 </footer>

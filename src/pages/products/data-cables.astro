@@ -3,6 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import Navbar from "../../components/Navbar.astro";
 import Footer from "../../components/Footer.astro";
 import { cableSeries } from "../../data/cableSeries";
+import catalogueUrl from "../../content/downloads/oem-data-cables.pdf?url";
 
 const visibleSeries = ["golf-series", "golf-premium"];
 
@@ -26,7 +27,8 @@ const cables = cableSeries
     <h1 class="text-5xl font-bold">Data & Charging Cables</h1>
     <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-600">
       Explore our range of charging and data cables designed for reliability,
-      fast charging and OEM manufacturing. 
+      fast charging.
+      We don't use Copper Clad Aluminium (CCA) in our cables, We do our best to source pure copper strands. 
       <br><br> 
       <h1 class="text-3xl font-bold">PAN India Delivery Available</h1>
     </p>
@@ -89,6 +91,32 @@ const cables = cableSeries
         </div>
       ))}
     </div>
+    <br><br><br>
+    <section class="mx-auto mt-24 max-w-3xl">
+      <h2 class="text-5xl font-bold">OEM Data Cables</h2>
+      <p class="mt-6 text-lg font-bold text-gray-600">
+        Want to build your own brand?
+      </p>
+      <p class="mt-4 text-lg text-gray-600">
+        Check out our OEM data cable catalogue for more information on our products, specifications and pricing.
+      </p>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a
+          href={catalogueUrl}
+          download="Maira-Tech-OEM-Data-Cables.pdf"
+          class="rounded-xl bg-black px-8 py-4 font-semibold text-white"
+        >
+          Download Catalogue (PDF)
+        </a>
+        <button
+          type="button"
+          class="open-contact-modal cursor-pointer rounded-xl border border-gray-300 px-8 py-4 font-semibold"
+        >
+          Request a Quote
+        </button>
+      </div>
+</section>
   </main>
 
   <Footer />
