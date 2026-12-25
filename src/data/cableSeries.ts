@@ -129,6 +129,8 @@ export const cableSeries = [
     {
     id: "usb-a-to-type-c",
     name: "USB-A to Type-C",
+    design: "Golf Premium",
+    sku: "MTI3A4CU2CWG",
     connector: "Type-C",
     lengths: [
         "1 Meter"
@@ -145,8 +147,9 @@ export const cableSeries = [
     razorpayButtonId: "pl_UDpzKVXDUc7MEe",
     buynow: "https://amzn.in/d/08AckXDr",
     image: [
-        "/images/products/USBTOCCOrrect.png",
-        "/images/products/golfredusbtoc.png",
+        "/images/products/usbtoc1.jpg",
+        "/images/products/usbtoc2.jpg",
+        "/images/products/usbtoc3.jpg"
     ],       
     
     },
@@ -154,6 +157,8 @@ export const cableSeries = [
     {
         id: "usb-a-to-lightning",
         name: "USB-A to Lightning (iPhone)",
+        sku: "MTI3A4CU2LWG",
+        design: "Golf Premium",
         connector: "Lighning",
         lengths: [
         "1 Meter"
@@ -170,8 +175,9 @@ export const cableSeries = [
         razorpayButtonId: "pl_UDq10yJP9dJYhP",
         buynow: "https://amzn.in/d/0f1deeU3",
         image: [
-            "/images/products/USBtoIPcorrect.png",
-            "/images/products/golfredusbtoip.png",
+            "/images/products/usbtoiphone1.jpg",
+            "/images/products/usbtoiphone2.jpg",
+            "/images/products/usbtoiphone3.jpg"
         ],
         
     }
@@ -260,7 +266,9 @@ export const cableSeries = [
     {
     id: "usb-c-to-type-c",
     name: "USB-C to Type-C",
+    sku: "MTI3A5CC2CWG",
     connector: "Type-C",
+    design: "Golf Premium",
     lengths: [
         "1 Meter", 
         ],
@@ -274,13 +282,19 @@ export const cableSeries = [
     
     razorpayButtonId: "pl_UDoxppuPmuHvhk",
     buynow: "https://amzn.in/d/07sRbHmy",
-    image: ["/images/products/CtoCtypeCorrect.png"],       
+    image: [
+        "/images/products/ctoc1.jpg",
+        "/images/products/ctoc2.jpg",
+        "/images/products/ctoc3.jpg"
+    ],       
     price: 299
     },
 
     {
         id: "usb-c-to-lightning",
         name: "USB-C to Lightning (iPhone)",
+        sku: "MTI3A5CC2LWG",
+        design: "Golf Premium",
         connector: "Lighning",
         lengths: [
         "1 Meter"
@@ -294,7 +308,11 @@ export const cableSeries = [
         ],
         razorpayButtonId: "pl_UDptbe3cM0F0bc",
         buynow: "https://amzn.in/d/0feQKFu5",
-        image: ["/images/products/CtoIphonecorrect.png"],
+        image: [
+            "/images/products/ctoiphone1.jpg",
+            "/images/products/ctoiphone2.jpg",
+            "/images/products/ctoiphone3.jpg"
+        ],
         price: 299
     }
 
