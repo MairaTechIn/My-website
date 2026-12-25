@@ -19,6 +19,9 @@ const products = powerBanks.flatMap((series) =>
       fast charging and OEM manufacturing.
       <br><br><br>
       <h1 class="text-3xl font-bold">PAN India Delivery Available</h1>
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-600">
+        Once your payment goes through, we will ship your order within 24 hours. You will receive a tracking number on Whatsapp and SMS to track your order.
+      </p>
     </p>
 
     <div class="mx-auto mt-16 flex max-w-7xl flex-wrap justify-center gap-8">
@@ -67,6 +70,7 @@ const products = powerBanks.flatMap((series) =>
           </dl>
 
           {item.price > 0 && <p class="mt-4 text-3xl font-bold">₹{item.price}</p>}
+          <p class="mt-2 text-sm text-gray-400">Inclusive of all taxes and shipping</p>
 
           <div class="mt-auto w-full pt-6">
             {item.razorpayButtonId && (

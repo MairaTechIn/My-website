@@ -1,0 +1,24 @@
+---
+const paths = [
+  { title: "Shop for yourself", text: "Cables and accessories for personal use.", action: "View products", href: "/#products" },
+  { title: "Bulk orders", text: "Buying in quantity for your shop or business.", action: "Get bulk pricing", href: "/partners/bulk-orders" },
+  { title: "Distributorship", text: "Sell Maira Tech products in your area.", action: "Apply now", href: "/partners/distributorship" },
+  { title: "OEM / your brand", text: "Get products made under your own brand.", action: "Discuss OEM", href: "/partners/oem" },
+];
+---
+
+<section id="partners" class="mx-auto max-w-6xl scroll-mt-24 px-6 py-16">
+  <h2 class="text-center text-3xl font-bold">How can we help you?</h2>
+  <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    {paths.map((p) => (
+      <a
+        href={p.href}
+        class="flex flex-col rounded-2xl border border-slate-200 border-t-4 border-t-amber-400 p-6 transition hover:-translate-y-1 hover:shadow-lg"
+      >
+        <h3 class="text-xl font-bold">{p.title}</h3>
+        <p class="mt-3 text-slate-600">{p.text}</p>
+        <span class="mt-auto pt-6 font-semibold text-amber-700">{p.action} →</span>
+      </a>
+    ))}
+  </div>
+</section>

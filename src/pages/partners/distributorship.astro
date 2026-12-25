@@ -1,0 +1,89 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Navbar from "../../components/Navbar.astro";
+import Footer from "../../components/Footer.astro";
+
+const blocks = [
+  { title: "Why partner with us", items: ["Deal directly with the manufacturer", "PAN India delivery", "OEM and product expertise"] },
+  { title: "Who we're looking for", items: ["Mobile accessory wholesalers", "Electronics dealers", "People with a retailer network"] },
+  { title: "How it works", items: ["Apply below", "We discuss your area and targets", "Agree terms in writing", "Place your first order"] },
+];
+const faqs = [
+  { q: "What is the minimum order?", a: "It depends on the products and your area. We'll confirm it when we discuss your application." },
+  { q: "Will I get an exclusive area?", a: "Area arrangements are discussed case by case and confirmed only in a written agreement." },
+  { q: "What are the payment terms?", a: "We'll share them along with pricing before you place an order." },
+];
+const fields: { name: string; type: "text" | "tel" | "number"; optional?: boolean }[] = [
+  { name: "Name", type: "text" },
+  { name: "Business name", type: "text" },
+  { name: "Phone number", type: "tel" },
+  { name: "City and state", type: "text" },
+  { name: "Area you want to cover", type: "text" },
+  { name: "GSTIN (if you have one)", type: "text", optional: true },
+  { name: "Years in business", type: "number" },
+  { name: "Expected monthly quantity", type: "number" },
+];
+const field = "mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200";
+---
+
+<Layout title="Become a Distributor | Maira Tech Industry">
+  <Navbar />
+
+  <main class="bg-slate-50 text-slate-900">
+    <section class="bg-slate-950 px-6 py-20 text-center text-white">
+      <h1 class="text-4xl font-bold md:text-5xl">Become a Maira Tech Distributor</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-300">Grow your business by selling our products in your area.</p>
+      <a href="#apply" class="mt-8 inline-block rounded-lg bg-amber-400 px-6 py-3 font-semibold text-slate-950 hover:bg-amber-300">Apply now</a>
+    </section>
+
+    <section class="mx-auto grid max-w-5xl gap-6 px-6 py-16 md:grid-cols-3">
+      {blocks.map((block) => (
+        <div class="rounded-2xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6">
+          <h2 class="text-xl font-bold">{block.title}</h2>
+          <ul class="mt-4 list-disc space-y-2 pl-5 text-slate-600">
+            {block.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      ))}
+    </section>
+
+    <section id="apply" class="mx-auto max-w-xl scroll-mt-24 px-6 pb-16">
+      <form id="distributorForm" class="space-y-4 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 class="text-2xl font-bold">Distributor application</h2>
+        {fields.map((f) => (
+          <label class="block text-sm font-medium">
+            {f.name}
+            <input name={f.name} type={f.type} min={f.type === "number" ? 0 : undefined} required={!f.optional} class={field} />
+          </label>
+        ))}
+        <button class="w-full cursor-pointer rounded-lg bg-amber-400 py-3 font-semibold hover:bg-amber-300">Continue on WhatsApp</button>
+        <p class="text-center text-sm text-slate-500">Press send in WhatsApp to deliver your application.</p>
+      </form>
+    </section>
+
+    <section class="mx-auto max-w-2xl px-6 pb-20">
+      <h2 class="text-center text-2xl font-bold">Common questions</h2>
+      <div class="mt-8 space-y-3">
+        {faqs.map((f) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-5">
+            <summary class="cursor-pointer font-semibold">{f.q}</summary>
+            <p class="mt-3 text-slate-600">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<script>
+  const form = document.getElementById("distributorForm") as HTMLFormElement;
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const lines = [...new FormData(form)].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+    const message = ["Distributor application", ...lines].join("\n");
+    window.open(`https://wa.me/919996783717?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+  });
+</script>

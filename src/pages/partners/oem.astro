@@ -1,0 +1,73 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Navbar from "../../components/Navbar.astro";
+import Footer from "../../components/Footer.astro";
+import catalogueUrl from "../../content/downloads/oem-data-cables.pdf?url";
+
+const custom = ["Logo printing", "Packaging design", "Cable length", "Colour", "Specifications"];
+const send = [
+  "Your brand name and logo file",
+  "A sample or reference photo",
+  "Cable type, length and colour",
+  "Quantity and target price",
+];
+const steps = ["Share your requirement", "Get a quotation", "Approve a sample", "Production and dispatch"];
+const field =
+  "mt-1 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-200";
+---
+
+<Layout title="OEM & Private Label | Maira Tech Industry">
+  <Navbar />
+
+  <main class="bg-slate-50 text-slate-900">
+    <section class="bg-slate-950 px-6 py-20 text-center text-white">
+      <h1 class="text-4xl font-bold md:text-5xl">Your Brand, Our Manufacturing</h1>
+      <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-300">OEM and private label products made to your requirements.</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="#enquiry" class="rounded-lg bg-amber-400 px-6 py-3 font-semibold text-slate-950 hover:bg-amber-300">Start your enquiry</a>
+        <a href={catalogueUrl} download="Maira-Tech-OEM-Data-Cables.pdf" class="rounded-lg border border-slate-600 px-6 py-3 font-semibold hover:bg-slate-800">Download catalogue (PDF)</a>
+      </div>
+    </section>
+
+    <section class="mx-auto grid max-w-5xl gap-6 px-6 py-16 md:grid-cols-3">
+      {[
+        { title: "What you can customise", items: custom },
+        { title: "What to send us", items: send },
+        { title: "How it works", items: steps },
+      ].map((block) => (
+        <div class="rounded-2xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6">
+          <h2 class="text-xl font-bold">{block.title}</h2>
+          <ul class="mt-4 list-disc space-y-2 pl-5 text-slate-600">
+            {block.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      ))}
+    </section>
+
+    <section id="enquiry" class="mx-auto max-w-xl scroll-mt-24 px-6 pb-20">
+      <form id="oemForm" class="space-y-4 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 class="text-2xl font-bold">OEM enquiry</h2>
+        <label class="block text-sm font-medium">Your name<input name="Name" required autocomplete="name" class={field} /></label>
+        <label class="block text-sm font-medium">Brand or company<input name="Brand" required autocomplete="organization" class={field} /></label>
+        <label class="block text-sm font-medium">Phone number<input name="Phone" type="tel" required autocomplete="tel" class={field} /></label>
+        <label class="block text-sm font-medium">Estimated quantity<input name="Quantity" type="number" min="1" required class={field} /></label>
+        <label class="block text-sm font-medium">Your requirement<textarea name="Requirement" required rows="4" class={field}></textarea></label>
+        <button class="w-full cursor-pointer rounded-lg bg-amber-400 py-3 font-semibold hover:bg-amber-300">Continue on WhatsApp</button>
+        <p class="text-center text-sm text-slate-500">Press send, then attach your logo or reference photos in the chat.</p>
+      </form>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<script>
+  const form = document.getElementById("oemForm") as HTMLFormElement;
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const lines = [...new FormData(form)].map(([key, value]) => `${key}: ${value}`);
+    const message = ["OEM enquiry", ...lines].join("\n");
+    window.open(`https://wa.me/919996783717?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+  });
+</script>
