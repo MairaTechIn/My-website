@@ -27,7 +27,7 @@ const products = powerBanks.flatMap((series) =>
               <img
                 src={src}
                 alt={`${item.name} photo ${i + 1}`}
-                class="h-72 w-full shrink-0 snap-center object-contain p-4"
+                class="aspect-square w-full shrink-0 snap-center object-cover"
               />
             ))}
           </div>
