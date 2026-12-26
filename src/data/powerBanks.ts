@@ -29,7 +29,7 @@ export const powerBanks = [
       {
         id: "3-in-one",
         name: "3-in-1 Battery Pack",
-        sku: "MTI5KMAHWWPB",
+        sku: "MTI10KMAHWWPB",
         battery: "10000 mAh",
         batteryType: "Lithium-ion",
         input: ["Type-C", "Lightning"],

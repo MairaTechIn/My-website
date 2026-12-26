@@ -1,3 +1,4 @@
+
 ---
 import Layout from "../../layouts/Layout.astro";
 import Navbar from "../../components/Navbar.astro";
@@ -5,51 +6,196 @@ import Footer from "../../components/Footer.astro";
 import WarrantyContent from "../../content/policies/warranty.md";
 
 const summary = [
-  { title: "6-month warranty", text: "Covers eligible manufacturing defects." },
-  { title: "Replacement", text: "Approved claims receive a replacement product." },
-  { title: "Cancel before dispatch", text: "Orders cancelled before dispatch are eligible for a refund." },
-  { title: "After shipment", text: "Refunds are not available after shipment." },
+  {
+    number: "01",
+    title: "6-month coverage",
+    text: "For eligible Maira Tech charging and data cables, as stated on the product listing or invoice.",
+  },
+  {
+    number: "02",
+    title: "Manufacturing defects",
+    text: "Covers faults in materials or workmanship under normal use.",
+  },
+  {
+    number: "03",
+    title: "Replacement first",
+    text: "Verified warranty claims are normally resolved through replacement.",
+  },
+  {
+    number: "04",
+    title: "48-hour DOA reporting",
+    text: "Please report products received damaged or non-functional within 48 hours of delivery.",
+  },
 ];
 ---
 
-<Layout title="Warranty & Return Policy | Maira Tech Industry">
+<Layout title="Warranty & Returns | Maira Tech Industry">
   <Navbar />
 
-  <main class="bg-slate-50 text-slate-900 print:bg-white">
-    <section class="bg-slate-950 px-6 py-20 text-center text-white print:hidden">
-      <div class="mx-auto h-1 w-16 bg-amber-400"></div>
-      <h1 class="mt-6 text-4xl font-bold md:text-5xl">Warranty & Return Policy</h1>
-      <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-300">
-        Our warranty coverage, replacement process, return policy and your responsibilities.
-      </p>
-      <div class="mt-8 flex flex-wrap justify-center gap-4">
-        <button type="button" onclick="window.print()" class="cursor-pointer rounded-lg bg-amber-400 px-6 py-3 font-semibold text-slate-950 hover:bg-amber-300">
-          Save as PDF
-        </button>
-        <button type="button" class="open-contact-modal cursor-pointer rounded-lg border border-slate-600 px-6 py-3 font-semibold hover:bg-slate-800">
-          Contact Support
-        </button>
+  <main class="bg-slate-50 text-slate-900">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-slate-950 px-6 py-16 text-white md:py-24 print:bg-white print:py-8 print:text-slate-900">
+      <div class="pointer-events-none absolute -right-24 -top-32 h-96 w-96 rounded-full bg-amber-400/10 blur-3xl print:hidden"></div>
+      <div class="pointer-events-none absolute -bottom-40 -left-20 h-80 w-80 rounded-full bg-blue-400/10 blur-3xl print:hidden"></div>
+
+      <div class="relative mx-auto max-w-5xl">
+        <div class="mb-6 flex items-center gap-3">
+          <span class="h-px w-10 bg-amber-400"></span>
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-amber-300 print:text-amber-700">
+            Maira Tech Industry · Customer Support
+          </p>
+        </div>
+
+        <h1 class="max-w-3xl text-4xl font-bold leading-tight tracking-tight md:text-6xl">
+          A clear policy.<br />
+          A fair way to put things right.
+        </h1>
+
+        <p class="mt-6 max-w-2xl text-base leading-7 text-slate-300 md:text-lg print:text-slate-700">
+          If something isn't right with an eligible product, we'll review the issue
+          and help you with the next steps. Here's how our warranty and return
+          process works.
+        </p>
+
+        <div class="mt-9 flex flex-wrap gap-3 print:hidden">
+          <a
+            href="https://wa.me/919996783717?text=Hello%20Maira%20Tech%2C%20I%20need%20help%20with%20a%20warranty%20or%20return."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-lg bg-amber-400 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-amber-300"
+          >
+            Get warranty support
+            <span class="ml-2" aria-hidden="true">↗</span>
+          </a>
+
+          <button
+            type="button"
+            onclick="window.print()"
+            class="inline-flex cursor-pointer items-center justify-center rounded-lg border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:border-slate-400 hover:bg-slate-800"
+          >
+            Save or print policy
+          </button>
+        </div>
+
+        <p class="mt-8 text-xs text-slate-400 print:text-slate-600">
+          Policy updated: 27 December 2026
+        </p>
       </div>
     </section>
 
-    <section aria-label="Warranty summary" class="mx-auto grid max-w-5xl gap-4 px-6 pt-16 sm:grid-cols-2 lg:grid-cols-4 print:hidden">
+    <!-- Summary -->
+    <section
+      aria-label="Warranty at a glance"
+      class="mx-auto grid max-w-6xl gap-4 px-6 py-10 sm:grid-cols-2 lg:grid-cols-4 md:py-14 print:grid-cols-2 print:py-6"
+    >
       {summary.map((item) => (
-        <div class="rounded-2xl border border-slate-200 border-t-4 border-t-amber-400 bg-white p-6">
-          <h2 class="text-lg font-bold">{item.title}</h2>
-          <p class="mt-2 text-slate-600">{item.text}</p>
-        </div>
+        <article class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <p class="text-xs font-bold tracking-widest text-amber-600">{item.number}</p>
+          <h2 class="mt-4 text-lg font-bold tracking-tight">{item.title}</h2>
+          <p class="mt-2 text-sm leading-6 text-slate-600">{item.text}</p>
+        </article>
       ))}
     </section>
 
-    <section class="mx-auto max-w-4xl px-6 py-16 print:p-0">
-      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-12 print:border-0 print:p-0">
-        <div class="mb-8 border-b border-slate-200 pb-6">
-          <h2 class="text-3xl font-bold">Maira Tech Industry: Policy Document</h2>
-          <p class="mt-2 text-sm text-slate-500">Last updated: August 2026</p>
-        </div>
-        <article class="prose prose-slate max-w-none md:prose-lg">
-          <WarrantyContent />
+    <!-- Policy content -->
+    <section class="mx-auto max-w-5xl px-6 pb-16 md:pb-24 print:px-0 print:pb-0">
+      <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_260px] print:block">
+        <article class="min-w-0 rounded-2xl border border-slate-200 bg-white px-6 py-8 shadow-sm md:px-10 md:py-12 print:border-0 print:p-0 print:shadow-none">
+          <div class="mb-9 border-b border-slate-200 pb-7">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-600">
+              Official policy
+            </p>
+            <h2 class="mt-3 text-2xl font-bold tracking-tight md:text-3xl">
+              Warranty & Return Policy
+            </h2>
+            <p class="mt-3 max-w-2xl text-sm leading-6 text-slate-500">
+              Please read this policy before submitting a claim. Product-specific
+              warranty details shown on the relevant listing or invoice also apply.
+            </p>
+          </div>
+
+          <div class="warranty-prose">
+            <WarrantyContent />
+          </div>
         </article>
+
+        <!-- Support sidebar -->
+        <aside class="space-y-4 print:hidden">
+          <div class="rounded-2xl bg-slate-950 p-6 text-white">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">
+              Need help?
+            </p>
+            <h2 class="mt-3 text-xl font-bold">Let's sort it out.</h2>
+            <p class="mt-3 text-sm leading-6 text-slate-300">
+              Share your order details and a short description of the issue.
+              Our team will guide you through the claim process.
+            </p>
+
+            <a
+              href="https://wa.me/919996783717?text=Hello%20Maira%20Tech%2C%20I%20need%20warranty%20support."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 flex w-full items-center justify-center rounded-lg bg-amber-400 px-4 py-3 text-sm font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Contact on WhatsApp ↗
+            </a>
+
+            <a
+              href="mailto:mairatechindustry@gmail.com?subject=Warranty%20or%20Return%20Request"
+              class="mt-3 flex w-full items-center justify-center rounded-lg border border-slate-700 px-4 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+            >
+              Send an email
+            </a>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <h3 class="font-bold">Keep these details handy</h3>
+            <ul class="mt-4 space-y-3 text-sm leading-5 text-slate-600">
+              <li class="flex gap-2">
+                <span class="text-amber-600">✓</span>
+                Order ID or purchase invoice
+              </li>
+              <li class="flex gap-2">
+                <span class="text-amber-600">✓</span>
+                Product and packaging photographs
+              </li>
+              <li class="flex gap-2">
+                <span class="text-amber-600">✓</span>
+                A short video showing the issue
+              </li>
+              <li class="flex gap-2">
+                <span class="text-amber-600">✓</span>
+                Your name and contact number
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <h3 class="font-bold">Contact details</h3>
+            <div class="mt-4 space-y-3 text-sm text-slate-600">
+              <p>
+                <span class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Phone</span>
+                <a class="mt-1 inline-block font-medium text-slate-900 hover:text-amber-700" href="tel:+919996783717">
+                  +91 99967 83717
+                </a>
+              </p>
+              <p>
+                <span class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Email</span>
+                <a class="mt-1 inline-block break-all font-medium text-slate-900 hover:text-amber-700" href="mailto:mairatechindustry@gmail.com">
+                  mairatechindustry@gmail.com
+                </a>
+              </p>
+              <p>
+                <span class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Address</span>
+                <span class="mt-1 block">
+                  Shop No. 9, Bhagat Ram Market,<br />
+                  DD Colony, Kurukshetra,<br />
+                  Haryana 136118, India
+                </span>
+              </p>
+            </div>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
@@ -58,9 +204,148 @@ const summary = [
 </Layout>
 
 <style is:global>
+  .warranty-prose {
+    color: #475569;
+    font-size: 0.96rem;
+    line-height: 1.85;
+  }
+
+  .warranty-prose h2 {
+    margin-top: 2.8rem;
+    margin-bottom: 1rem;
+    color: #0f172a;
+    font-size: 1.45rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    line-height: 1.35;
+    scroll-margin-top: 6rem;
+  }
+
+  .warranty-prose h3 {
+    margin-top: 1.8rem;
+    margin-bottom: 0.65rem;
+    color: #1e293b;
+    font-size: 1.08rem;
+    font-weight: 700;
+  }
+
+  .warranty-prose p {
+    margin: 0.9rem 0;
+  }
+
+  .warranty-prose strong {
+    color: #0f172a;
+    font-weight: 700;
+  }
+
+  .warranty-prose ul,
+  .warranty-prose ol {
+    margin: 1rem 0;
+    padding-left: 1.4rem;
+  }
+
+  .warranty-prose ul {
+    list-style: disc;
+  }
+
+  .warranty-prose ol {
+    list-style: decimal;
+  }
+
+  .warranty-prose li {
+    margin: 0.45rem 0;
+    padding-left: 0.2rem;
+  }
+
+  .warranty-prose blockquote {
+    margin: 1.5rem 0;
+    border-left: 3px solid #fbbf24;
+    border-radius: 0 0.75rem 0.75rem 0;
+    background: #fffbeb;
+    padding: 1rem 1.25rem;
+    color: #78350f;
+  }
+
+  .warranty-prose blockquote p {
+    margin: 0.35rem 0;
+  }
+
+  .warranty-prose table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 1.25rem 0;
+    font-size: 0.9rem;
+  }
+
+  .warranty-prose th,
+  .warranty-prose td {
+    border: 1px solid #e2e8f0;
+    padding: 0.75rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .warranty-prose th {
+    background: #f8fafc;
+    color: #0f172a;
+    font-weight: 700;
+  }
+
+  .warranty-prose a {
+    color: #b45309;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .warranty-prose hr {
+    margin: 2rem 0;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+  }
+
   @media print {
-    header, footer { display: none !important; }
-    h2, h3 { break-after: avoid; }
-    tr, li { break-inside: avoid; }
+    body {
+      background: white !important;
+      color: black !important;
+    }
+
+    header,
+    footer,
+    nav,
+    aside,
+    button,
+    .print\\:hidden {
+      display: none !important;
+    }
+
+    main,
+    article {
+      background: white !important;
+      box-shadow: none !important;
+    }
+
+    .warranty-prose {
+      color: #222;
+      font-size: 10pt;
+      line-height: 1.55;
+    }
+
+    .warranty-prose h2,
+    .warranty-prose h3 {
+      break-after: avoid;
+    }
+
+    .warranty-prose li,
+    .warranty-prose tr,
+    blockquote {
+      break-inside: avoid;
+    }
+
+    a {
+      color: inherit !important;
+      text-decoration: none !important;
+    }
   }
 </style>
