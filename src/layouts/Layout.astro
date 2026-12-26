@@ -8,6 +8,28 @@ interface Props {
 const {
   title = "Maira Tech Industry | Premium Electronic Accessories Manufacturer"
 } = Astro.props;
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Maira Tech Industry",
+  url: "https://mairatechindustry.in/",
+  logo: "https://mairatechindustry.in/images/mairalogo.png",
+  email: "mairatechindustry@gmail.com",
+  telephone: "+919996783717",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "No 9, Bhagat Ram Market, DD Colony",
+    addressLocality: "Kurukshetra",
+    addressRegion: "Haryana",
+    postalCode: "136118",
+    addressCountry: "IN",
+  },
+  sameAs: [
+    "https://instagram.com/mairatechindustry",
+    "https://www.facebook.com/share/1Bf3iYRNWa/",
+  ],
+};
 ---
 
 <!DOCTYPE html>
@@ -35,6 +57,8 @@ content="Maira Tech Industry manufactures premium electronic accessories, charge
 <link
 href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
 rel="stylesheet" />
+
+<script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 
 </head>
 
