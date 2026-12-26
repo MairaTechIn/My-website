@@ -1,0 +1,235 @@
+
+---
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+
+const steps = [
+  {
+    number: "01",
+    title: "It starts with a little curiosity",
+    text: "Before we started operations in 2025, we spent almost two years studying the market, understanding products and looking closely at what goes into making everyday electronic accessories. We wanted to understand not just what sells, but why some products work better than others.",
+  },
+  {
+    number: "02",
+    title: "Understanding the materials",
+    text: "A product is only as good as the materials and components that go into it. In our cable manufacturing work, that means paying attention to copper conductors, connectors and the materials used for insulation and moulding. We explore different grades of PVC, ABS and TPU to understand where each material works best.",
+  },
+  {
+    number: "03",
+    title: "Getting the details right",
+    text: "Moulds, dimensions and component fit can make a bigger difference than most people realise. We work with experienced manufacturing partners to develop moulds and refine product designs, paying attention to the small details that influence the finished product.",
+  },
+  {
+    number: "04",
+    title: "From components to a finished product",
+    text: "This is where the different pieces come together. For our data cables, connectors are soldered and finished through overmoulding at our own facility. Some specialised processes, such as cable jacketing, are handled with the help of manufacturing partners. We believe in being directly involved in the stages that matter to the finished product.",
+  },
+  {
+    number: "05",
+    title: "Testing, not just looking",
+    text: "A cable can look perfectly fine and still fail to perform as expected. That's why we use industrial data cable testing equipment and Treedix testers to evaluate our finished cables. Testing helps us understand how a product performs beyond its appearance.",
+  },
+  {
+    number: "06",
+    title: "The final checks",
+    text: "Before a product leaves our facility, it goes through a final inspection and packing process. We pay attention to its finish, condition and presentation. It is the last opportunity to catch something that should not make its way to the customer.",
+  },
+];
+---
+
+<Layout title="Our Manufacturing Process | Maira Tech Industry">
+  <Navbar />
+
+  <main class="mx-auto max-w-5xl px-6 py-16 md:py-24">
+
+    <!-- INTRO -->
+    <section class="max-w-3xl">
+      <p class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600">
+        Behind the products
+      </p>
+
+      <h1 class="mt-4 text-4xl font-bold tracking-tight text-slate-900 md:text-6xl">
+        There's more to a product than meets the eye.
+      </h1>
+
+      <p class="mt-7 text-lg leading-8 text-slate-600">
+        A data cable might look like a simple product. A wire, a couple
+        of connectors and some plastic around it. But getting all those
+        parts to work together properly takes considerably more thought.
+      </p>
+
+      <p class="mt-4 leading-8 text-slate-600">
+        The choice of conductor, the quality of the connectors, the
+        material used for moulding, the dimensions of the mould and
+        even the way a cable is assembled can affect the finished
+        product.
+      </p>
+
+      <p class="mt-4 leading-8 text-slate-600">
+        That's the part of manufacturing that interests us. At Maira
+        Tech Industry, we spend time understanding these details,
+        experimenting with materials and exploring how everyday
+        electronic products can be made better without making them
+        unnecessarily expensive.
+      </p>
+    </section>
+
+    <!-- MANUFACTURING PROCESS -->
+    <section class="mt-20">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600">
+          From the drawing board to production
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
+          What goes into making a cable?
+        </h2>
+
+        <p class="mt-4 leading-7 text-slate-600">
+          There's no single trick to making a good product. It's a
+          combination of decisions, experiments and production
+          processes. Here's a little look at how we approach it.
+        </p>
+      </div>
+
+      <ol class="mt-12 grid gap-5 sm:grid-cols-2">
+        {steps.map((step) => (
+          <li class="relative rounded-2xl border border-slate-200 bg-white p-7 transition hover:border-amber-300 hover:shadow-sm">
+            <span class="text-sm font-bold tracking-widest text-amber-600">
+              {step.number}
+            </span>
+
+            <h3 class="mt-4 text-xl font-bold text-slate-900">
+              {step.title}
+            </h3>
+
+            <p class="mt-3 leading-7 text-slate-600">
+              {step.text}
+            </p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="mt-20">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600">
+          A look inside
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
+          Not everything happens on paper.
+        </h2>
+
+        <p class="mt-4 leading-7 text-slate-600">
+          Here's a glimpse of the display moulding process at our
+          facility. It's one of the production operations that turns
+          a design into something tangible.
+        </p>
+      </div>
+
+      <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-black shadow-sm">
+        <div class="aspect-video">
+          <iframe
+            class="h-full w-full"
+            src="https://www.youtube-nocookie.com/embed/ZHyf6m-lmjk"
+            title="Display moulding process | Maira Tech Industry"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <p class="mt-3 text-sm text-slate-500">
+        Manufacturing footage from Maira Tech Industry.
+        <a
+          href="https://youtu.be/ZHyf6m-lmjk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-amber-700 hover:underline"
+        >
+          Watch on YouTube
+        </a>
+      </p>
+    </section>
+
+    <!-- BROADER PRODUCT DEVELOPMENT -->
+    <section class="mt-20 grid gap-8 md:grid-cols-2 md:items-center">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-600">
+          Beyond cables
+        </p>
+
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
+          The product may change. The curiosity doesn't.
+        </h2>
+      </div>
+
+      <div>
+        <p class="leading-8 text-slate-600">
+          Data cables are currently a major part of what we do, but
+          our interest in manufacturing doesn't stop there. We also
+          explore ideas involving electronic accessories, plastic
+          components and related products.
+        </p>
+
+        <p class="mt-4 leading-8 text-slate-600">
+          Every product brings a different set of challenges. New
+          materials to understand, different components to evaluate
+          and new ways to approach production. That's what keeps the
+          work interesting.
+        </p>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="mt-20 rounded-3xl bg-slate-900 px-7 py-10 text-white md:px-12 md:py-14">
+      <p class="text-sm font-semibold uppercase tracking-[0.2em] text-amber-400">
+        Something we believe in
+      </p>
+
+      <h2 class="mt-4 max-w-2xl text-3xl font-bold tracking-tight md:text-4xl">
+        Better manufacturing doesn't always mean more expensive products.
+      </h2>
+
+      <p class="mt-6 max-w-3xl leading-8 text-slate-300">
+        We believe good products should be accessible. Improving a
+        material, refining a process or finding a smarter way to
+        manufacture something shouldn't automatically make the
+        finished product expensive.
+      </p>
+
+      <p class="mt-4 max-w-3xl leading-8 text-slate-300">
+        We'd rather put the effort into understanding how something
+        works, finding practical improvements and avoiding costs
+        that don't add real value to the product.
+      </p>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="mt-20 max-w-3xl">
+      <h2 class="text-2xl font-bold text-slate-900 md:text-3xl">
+        We're just getting started.
+      </h2>
+
+      <p class="mt-5 leading-8 text-slate-600">
+        Manufacturing is a learning process. There are always new
+        materials to explore, better methods to discover and ideas
+        worth experimenting with. We don't claim to have everything
+        figured out. We simply enjoy understanding how things are
+        made and finding ways to make them better.
+      </p>
+
+      <p class="mt-4 leading-8 text-slate-600">
+        That's the approach we're building Maira Tech Industry around.
+      </p>
+    </section>
+
+  </main>
+
+  <Footer />
+</Layout>

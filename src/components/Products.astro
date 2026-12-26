@@ -1,146 +1,222 @@
 
-<section id="products" class="py-24 bg-gray-50">
+<section id="products" class="relative overflow-hidden bg-slate-50 py-16 sm:py-20 md:py-24">
 
-  <div class="mx-auto max-w-7xl px-6">
+  <div class="mx-auto max-w-7xl px-5 sm:px-6">
 
-    <h2 class="text-5xl font-bold">
-      Our Branded Products
-    </h2>
+    <!-- SECTION INTRO -->
+    <div class="max-w-2xl">
 
-    <p class="mt-4 max-w-2xl text-gray-600">
-      Designed and manufactured to meet the demands of modern electronics.
-    </p>
+      <div class="mb-5 flex items-center gap-3">
+        <span class="h-px w-8 bg-amber-500"></span>
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-500">
+          Explore our range
+        </p>
+      </div>
 
-    <div class="mt-16 grid gap-8 md:grid-cols-2">
+      <h2 class="text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-5xl">
+        Products made for everyday technology.
+      </h2>
 
-      <a href="/products/data-cables" class="group rounded-2xl bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-2 hover:shadow-xl">
+      <p class="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+        From the cables that connect our devices to the accessories
+        that keep them powered, explore what we're working on.
+      </p>
 
-        <img
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="mt-10 grid gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:gap-8">
+
+      <!-- DATA CABLES -->
+      <a
+        href="/products/data-cables"
+        class="group relative flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-xl sm:rounded-3xl sm:p-6"
+      >
+
+        <div class="relative flex h-56 items-center justify-center overflow-hidden rounded-xl bg-slate-50 sm:h-64 md:h-72">
+
+          <span class="absolute left-4 top-4 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+            Connectivity
+          </span>
+
+          <img
             src="/images/products/ctoipbackside.png"
-            alt="Data Cable"
-            class="mx-auto h-72 object-contain transition duration-300 group-hover:scale-105"
-        />
+            alt="Maira Tech data cables"
+            loading="lazy"
+            class="h-full w-full object-contain p-3 transition duration-500 group-hover:scale-105 sm:p-5"
+          />
 
-        <h3 class="mt-6 text-2xl font-semibold">
+        </div>
+
+        <div class="flex flex-1 flex-col px-1 pt-5 sm:px-2 sm:pt-6">
+
+          <h3 class="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
             Data Cables
-        </h3>
+          </h3>
 
-        <p class="mt-3 text-gray-600">
-            Reliable charging and high-speed data transfer solutions.
-        </p>
+          <p class="mt-2 text-sm leading-6 text-slate-500 sm:text-base">
+            Charging and data cables in different connectors,
+            designs and specifications.
+          </p>
 
-        <!-- Arrow Section -->
-        <div class="mt-6 flex items-center justify-between">
+          <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-5 mt-6">
 
-            <span class="font-medium text-gray-900">
-            View Products
+            <span class="text-sm font-semibold text-slate-800">
+              Explore products
             </span>
 
-            <span
-            class="text-2xl transition-transform duration-300 group-hover:translate-x-2"
-            >
-            ↗
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-lg text-amber-400 transition duration-300 group-hover:translate-x-1 group-hover:bg-amber-400 group-hover:text-slate-950">
+              ↗
             </span>
+
+          </div>
 
         </div>
 
       </a>
 
-      <a href="/products/chargers" class="group rounded-2xl bg-white p-6 shadow-sm transition hover:shadow-lg">
 
-        <img
-          src="/images/products/chargerswhite.png"
-          alt="Charger"
-          class="mx-auto h-72 object-contain transition duration-300 group-hover:scale-105"
-        />
+      <!-- CHARGERS -->
+      <a
+        href="/products/chargers"
+        class="group relative flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-xl sm:rounded-3xl sm:p-6"
+      >
 
-        <h3 class="mt-6 text-2xl font-semibold">
-          Chargers
-        </h3>
+        <div class="relative flex h-56 items-center justify-center overflow-hidden rounded-xl bg-slate-50 sm:h-64 md:h-72">
 
-        <p class="mt-3 text-gray-600">
-          Built with safety, efficiency and long-lasting performance.
-        </p>
-        <!-- Arrow Section -->
-        <div class="mt-6 flex items-center justify-between">
+          <span class="absolute left-4 top-4 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+            Charging
+          </span>
 
-            <span class="font-medium text-gray-900">
-            View Products
+          <img
+            src="/images/products/chargerswhite.png"
+            alt="Maira Tech chargers"
+            loading="lazy"
+            class="h-full w-full object-contain p-3 transition duration-500 group-hover:scale-105 sm:p-5"
+          />
+
+        </div>
+
+        <div class="flex flex-1 flex-col px-1 pt-5 sm:px-2 sm:pt-6">
+
+          <h3 class="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+            Chargers
+          </h3>
+
+          <p class="mt-2 text-sm leading-6 text-slate-500 sm:text-base">
+            Charging solutions designed around everyday power
+            needs and device compatibility.
+          </p>
+
+          <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-5 mt-6">
+
+            <span class="text-sm font-semibold text-slate-800">
+              Explore products
             </span>
 
-            <span
-            class="text-2xl transition-transform duration-300 group-hover:translate-x-2"
-            >
-            ↗
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-lg text-amber-400 transition duration-300 group-hover:translate-x-1 group-hover:bg-amber-400 group-hover:text-slate-950">
+              ↗
             </span>
+
+          </div>
 
         </div>
 
       </a>
 
-      <a href="/products/power-banks" class="group rounded-2xl bg-white p-6 shadow-sm transition hover:shadow-lg">
 
-        <img
-          src="/images/products/powerbank.png"
-          alt="Plastic Components"
-          class="mx-auto h-72 object-contain transition duration-300 group-hover:scale-105"
-        />
+      <!-- POWER BANKS -->
+      <a
+        href="/products/power-banks"
+        class="group relative flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-xl sm:rounded-3xl sm:p-6"
+      >
 
-        <h3 class="mt-6 text-2xl font-semibold">
-          Power Banks
-        </h3>
+        <div class="relative flex h-56 items-center justify-center overflow-hidden rounded-xl bg-slate-50 sm:h-64 md:h-72">
 
-        <p class="mt-3 text-gray-600">
-          Reliable portable power for life on the move.
-        </p>
+          <span class="absolute left-4 top-4 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+            Portable Power
+          </span>
 
-        <!-- Arrow Section -->
-        <div class="mt-6 flex items-center justify-between">
+          <img
+            src="/images/products/powerbank.png"
+            alt="Maira Tech power banks"
+            loading="lazy"
+            class="h-full w-full object-contain p-3 transition duration-500 group-hover:scale-105 sm:p-5"
+          />
 
-            <span class="font-medium text-gray-900">
-            View Products
+        </div>
+
+        <div class="flex flex-1 flex-col px-1 pt-5 sm:px-2 sm:pt-6">
+
+          <h3 class="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+            Power Banks
+          </h3>
+
+          <p class="mt-2 text-sm leading-6 text-slate-500 sm:text-base">
+            Portable charging options for when you need power
+            away from a wall socket.
+          </p>
+
+          <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-5 mt-6">
+
+            <span class="text-sm font-semibold text-slate-800">
+              Explore products
             </span>
 
-            <span
-            class="text-2xl transition-transform duration-300 group-hover:translate-x-2"
-            >
-            ↗
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-lg text-amber-400 transition duration-300 group-hover:translate-x-1 group-hover:bg-amber-400 group-hover:text-slate-950">
+              ↗
             </span>
+
+          </div>
 
         </div>
 
       </a>
 
-      <a href="/products/earphones" class="group rounded-2xl bg-white p-6 shadow-sm transition hover:shadow-lg">
 
-        <img
-          src="/images/products/earphonesblack.png"
-          alt="OEM Manufacturing"
-          class="mx-auto h-72 object-contain transition duration-300 group-hover:scale-105"
-        />
+      <!-- EARPHONES -->
+      <a
+        href="/products/earphones"
+        class="group relative flex min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-amber-300 hover:shadow-xl sm:rounded-3xl sm:p-6"
+      >
 
-        <h3 class="mt-6 text-2xl font-semibold">
-          Wireless and Wired Earphones
-        </h3>
+        <div class="relative flex h-56 items-center justify-center overflow-hidden rounded-xl bg-slate-50 sm:h-64 md:h-72">
 
-        <p class="mt-3 text-gray-600">
-          Immersive sound with true wireless freedom.
+          <span class="absolute left-4 top-4 rounded-full border border-slate-200 bg-white/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+            Audio
+          </span>
 
-          Clear sound with dependable wired performance.
-        </p>
+          <img
+            src="/images/products/earphonesblack.png"
+            alt="Maira Tech wired and wireless earphones"
+            loading="lazy"
+            class="h-full w-full object-contain p-3 transition duration-500 group-hover:scale-105 sm:p-5"
+          />
 
-        <!-- Arrow Section -->
-        <div class="mt-6 flex items-center justify-between">
+        </div>
 
-            <span class="font-medium text-gray-900">
-            View Products
+        <div class="flex flex-1 flex-col px-1 pt-5 sm:px-2 sm:pt-6">
+
+          <h3 class="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+            Earphones
+          </h3>
+
+          <p class="mt-2 text-sm leading-6 text-slate-500 sm:text-base">
+            Wired and wireless audio options for music,
+            calls and everyday listening.
+          </p>
+
+          <div class="mt-auto flex items-center justify-between border-t border-slate-100 pt-5 mt-6">
+
+            <span class="text-sm font-semibold text-slate-800">
+              Explore products
             </span>
 
-            <span
-            class="text-2xl transition-transform duration-300 group-hover:translate-x-2"
-            >
-            ↗
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900 text-lg text-amber-400 transition duration-300 group-hover:translate-x-1 group-hover:bg-amber-400 group-hover:text-slate-950">
+              ↗
             </span>
+
+          </div>
 
         </div>
 
