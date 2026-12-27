@@ -91,7 +91,11 @@ Your 100W charger isn't going to force 100W into every phone you connect to it. 
 
 The phone, charger and cable have to agree on what they can safely support.
 
-\[IMAGE PLACEHOLDER 2 — A clear photograph of an actual charging adapter's output label. Highlight the voltage, current and wattage figures.\]
+![](/images/blog/applechargeroutput.webp)
+
+![](/images/blog/samsungchargeroutput.webp)
+
+![](/images/blog/vivochargeroutput.webp)
 
 ## 3. One Type-C cable doesn't necessarily suit every phone.
 
@@ -149,7 +153,7 @@ And there's another thing worth remembering.
 
 Buying a 5A cable for a device that only needs 3A isn't necessarily an upgrade. Sometimes it's just buying capacity you won't use.
 
-/Image
+![](/images/blog/packaingcurrent.webp)
 
 ![](/images/blog/usbtolightninglistingdescription.webp)
 
@@ -232,8 +236,6 @@ Depending on what you're evaluating, useful checks include:
 - Connector and joint performance.
 
 A charging notification is nice to see. But it isn't a test report.
-
-\[IMAGE PLACEHOLDER 8 — Actual photograph of a Maira Tech cable being tested.\]
 
 ## 7. Let's put this to a real-world test: Xiaomi Pad 8
 
