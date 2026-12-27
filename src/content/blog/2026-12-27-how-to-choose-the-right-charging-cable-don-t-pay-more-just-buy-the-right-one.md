@@ -237,35 +237,9 @@ Depending on what you're evaluating, useful checks include:
 
 A charging notification is nice to see. But it isn't a test report.
 
-## 7. Let's put this to a real-world test: Xiaomi Pad 8
+![](/images/blog/resistancetestimg.jpg)
 
-Instead of just throwing specifications at you, let's look at an actual device.
-
-The Xiaomi Pad 8 supports up to 45W charging. Xiaomi's Indian specifications mention a 67W adapter in the box, and the tablet's published charging profile includes 5–11V at up to 4.1A.
-
-That's an interesting combination because it gives us a practical example of why cable current capability matters.
-
-We're going to try something.
-
-We'll connect the original Xiaomi charging adapter to the Pad 8, first using a USB-C cable that doesn't support 5A, and then using a suitable 5A-capable cable.
-
-The tablet may charge with both cables. That's not the question.
-
-What we want to see is whether the cable's current capability makes a difference to the charging power the device can actually negotiate.
-
-\[IMAGE PLACEHOLDER 10 — Xiaomi Pad 8 connected to its original adapter using a cable without 5A support.\]
-
-\[IMAGE PLACEHOLDER 11 — The same tablet and adapter connected using a suitable 5A-capable cable.\]
-
-\[IMAGE PLACEHOLDER 12 — Actual voltage, current and wattage measurements from both tests.\]
-
-We'll keep the conditions as similar as possible and record the actual measurements.
-
-Of course, charging power can change with battery percentage, temperature and device usage. So we'll show the test conditions too, rather than simply taking a screenshot and declaring one cable the winner.
-
-That's the whole point of testing: finding out what actually happens, not what we assume should happen.
-
-## 8. Alright, which cable should you actually buy?
+## 7. Alright, which cable should you actually buy?
 
 Let's keep this simple.
 
