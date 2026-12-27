@@ -50,7 +50,7 @@ A little perspective helps.
 
 **The connector tells you what fits. The specifications tell you what works.**
 
-\[IMAGE PLACEHOLDER 1 — Your 3A and 5A Type-C cables photographed side by side.\]
+![](/images/blog/All%203.webp)
 
 ## 2. Before buying a cable, take a look at your charger.
 
@@ -149,11 +149,9 @@ And there's another thing worth remembering.
 
 Buying a 5A cable for a device that only needs 3A isn't necessarily an upgrade. Sometimes it's just buying capacity you won't use.
 
-\[IMAGE PLACEHOLDER 3 — Maira Tech 3A cable packaging.\]
+![](/images/blog/usbtolightninglistingdescription.webp)
 
-\[IMAGE PLACEHOLDER 4 — Maira Tech 5A cable packaging.\]
-
-\[IMAGE PLACEHOLDER 5 — Screenshot of your online product listing showing the 3A and 5A specifications.\]
+![](/images/blog/usbtoc5acurrent.webp)
 
 ## 5. What's hiding underneath that plastic jacket?
 
@@ -176,6 +174,8 @@ They're not the same thing, and they don't have the same electrical properties.
 That doesn't mean every CCA cable is automatically dangerous. What matters is whether the conductor is suitable for the current, cable length and intended application.
 
 But conductor material is certainly something worth knowing about when comparing cables.
+
+![](/images/blog/cca_vs_copper_cable.webp)
 
 ### Does wire thickness matter?
 
@@ -207,10 +207,6 @@ This is one reason why two cables that look almost identical can behave very dif
 
 The outside doesn't always tell the whole story.
 
-\[IMAGE PLACEHOLDER 6 — Close-up photograph of a cable cross-section showing its internal conductors.\]
-
-\[IMAGE PLACEHOLDER 7 — Photograph of your cable connected to electrical testing equipment.\]
-
 ## 6. Your phone says Fast Charging. Should you trust it?
 
 Here's something that can be misleading.
@@ -236,8 +232,6 @@ Depending on what you're evaluating, useful checks include:
 A charging notification is nice to see. But it isn't a test report.
 
 \[IMAGE PLACEHOLDER 8 — Actual photograph of a Maira Tech cable being tested.\]
-
-\[IMAGE PLACEHOLDER 9 — Your actual testing report. Highlight the measurements you want readers to understand.\]
 
 ## 7. Let's put this to a real-world test: Xiaomi Pad 8
 
