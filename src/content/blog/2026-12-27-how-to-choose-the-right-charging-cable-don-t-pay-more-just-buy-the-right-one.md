@@ -149,6 +149,8 @@ And there's another thing worth remembering.
 
 Buying a 5A cable for a device that only needs 3A isn't necessarily an upgrade. Sometimes it's just buying capacity you won't use.
 
+/Image
+
 ![](/images/blog/usbtolightninglistingdescription.webp)
 
 ![](/images/blog/usbtoc5acurrent.webp)
