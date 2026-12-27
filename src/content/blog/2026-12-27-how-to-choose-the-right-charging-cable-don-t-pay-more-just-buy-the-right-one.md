@@ -278,3 +278,5 @@ So the next time someone asks you how much you want to spend on a Type-C cable, 
 **What does my device actually need?**
 
 Buy the right cable. Not just the expensive one. And certainly not just the one with the biggest number on its box.
+
+Note: This blog will be updated regularly with new test results, improved testing methods, and the latest insights as we continue our research and development.
