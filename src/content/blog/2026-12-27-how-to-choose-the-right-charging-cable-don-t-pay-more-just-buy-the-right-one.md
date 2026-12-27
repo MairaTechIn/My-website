@@ -50,8 +50,6 @@ A little perspective helps.
 
 **The connector tells you what fits. The specifications tell you what works.**
 
-![](/images/blog/All%203.webp)
-
 ## 2. Before buying a cable, take a look at your charger.
 
 If you're using the original charging adapter that came with your phone, you're already halfway towards understanding what cable you need.
