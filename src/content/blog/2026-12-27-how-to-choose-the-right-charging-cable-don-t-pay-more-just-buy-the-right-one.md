@@ -8,7 +8,7 @@ description: >-
   buying one.
 date: 2026-12-27
 category: Blog
-draft: true
+draft: false
 ---
 Walk into a mobile accessories shop and ask for a Type-C cable. There's a good chance the first question you'll hear is:
 
