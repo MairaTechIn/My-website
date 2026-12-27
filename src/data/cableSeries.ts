@@ -130,12 +130,12 @@ export const cableSeries = [
     id: "usb-a-to-type-c",
     name: "USB-A to Type-C",
     design: "Golf Premium",
-    sku: "MTI3A4CU2CWG",
+    sku: "MTI5A4CU2CWG",
     connector: "Type-C",
     lengths: [
         "1 Meter"
         ],
-    current: ["3.1A", [" or "], ["5A"]],
+    current: ["5A"],
     colors: [
             {
             name: "White",
