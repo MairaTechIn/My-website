@@ -272,7 +272,7 @@ export const cableSeries = [
     lengths: [
         "1 Meter", 
         ],
-    current: ["3.1A", [" or "], ["5A"]],
+    current: ["3.1A"],
     colors: [
             {
             name: "White",
