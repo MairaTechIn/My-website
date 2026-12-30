@@ -1,4 +1,3 @@
-
 ---
 import ContactModal from "./ContactModal.astro";
 
@@ -17,30 +16,23 @@ const isActive = (href: string) =>
 ---
 
 <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur-xl">
-  <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-4 px-5 md:h-[84px] md:px-8">
+  <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-3 px-4 md:h-[84px] md:px-8">
 
     <!-- BRAND -->
-        <a href="/" class="group flex shrink-0 items-center gap-3">
-        <img
-            src="/images/mairalogo.png"
-            alt="Maira Tech Industry"
-            class="h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03] md:h-14"
-        />
-        
-        <div class="flex flex-col justify-center border-l border-slate-200 pl-3">
-            <span class="text-[17px] font-bold leading-tight tracking-tight text-slate-900 md:text-[19px]">
-            Maira Tech
-            </span>
-        
-            <span class="mt-1 flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.19em] text-slate-500">
-            <span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>
-            Industry
-            </span>
-        </div>
-        </a>
-            <!-- DESKTOP NAVIGATION -->
-    <div class="flex items-center gap-5 lg:gap-8">
-      <nav aria-label="Main" class="hidden items-center gap-5 md:flex lg:gap-7">
+    <a href="/" class="group flex shrink-0 items-center gap-3">
+      <img src="/images/mairalogo.png" alt="Maira Tech Industry" class="h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03] md:h-14" />
+      <div class="flex flex-col justify-center border-l border-slate-200 pl-3">
+        <span class="text-[17px] font-bold leading-tight tracking-tight text-slate-900 md:text-[19px]">Maira Tech</span>
+        <span class="mt-1 flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.19em] text-slate-500">
+          <span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span>
+          Industry
+        </span>
+      </div>
+    </a>
+
+    <div class="flex items-center gap-2 lg:gap-6">
+      <!-- DESKTOP NAVIGATION -->
+      <nav aria-label="Main" class="hidden items-center gap-4 md:flex lg:gap-7">
         {links.map((link) => (
           <a
             href={link.href}
@@ -50,22 +42,29 @@ const isActive = (href: string) =>
             {link.label}
           </a>
         ))}
-
-        <button
-          type="button"
-          class="open-contact-modal cursor-pointer text-[14px] font-medium text-slate-600 transition hover:text-slate-950"
-        >
+        <button type="button" class="open-contact-modal cursor-pointer text-[14px] font-medium text-slate-600 transition hover:text-slate-950">
           Contact
         </button>
       </nav>
 
-      <!-- QUOTE BUTTON -->
+      <!-- SEARCH BUTTON -->
       <button
+        id="search-btn"
         type="button"
-        class="open-contact-modal cursor-pointer whitespace-nowrap rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-semibold text-slate-950 shadow-sm transition hover:-translate-y-0.5 hover:bg-amber-300 hover:shadow-md md:px-5"
+        aria-label="Search"
+        aria-expanded="false"
+        aria-controls="search-panel"
+        class="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-slate-200 text-slate-800 transition hover:bg-slate-50"
       >
-        Get a Quote
-        <span class="ml-1.5">↗</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.3-4.3" />
+        </svg>
+      </button>
+
+      <!-- QUOTE BUTTON -->
+      <button type="button" class="open-contact-modal hidden cursor-pointer whitespace-nowrap rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-semibold text-slate-950 shadow-sm transition hover:bg-amber-300 min-[420px]:block md:hidden lg:block">
+        Get a Quote <span class="ml-1">↗</span>
       </button>
 
       <!-- MOBILE MENU BUTTON -->
@@ -75,35 +74,32 @@ const isActive = (href: string) =>
         aria-label="Toggle menu"
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-lg text-slate-800 transition hover:bg-slate-50 md:hidden"
-      >
-        ☰
-      </button>
+        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200 text-lg text-slate-800 transition hover:bg-slate-50 md:hidden"
+      >☰</button>
+    </div>
+  </div>
+
+  <!-- SEARCH PANEL -->
+  <div id="search-panel" data-pagefind-ignore class="hidden border-t border-slate-200 bg-white shadow-lg">
+    <div class="mx-auto max-h-[70vh] max-w-3xl overflow-y-auto px-4 py-4">
+      <div id="nav-search"></div>
     </div>
   </div>
 
   <!-- MOBILE MENU -->
-  <nav
-    id="mobile-menu"
-    aria-label="Mobile"
-    class="hidden border-t border-slate-200 bg-white px-5 pb-5 pt-3 shadow-lg md:hidden"
-  >
+  <nav id="mobile-menu" aria-label="Mobile" class="hidden border-t border-slate-200 bg-white px-5 pb-5 pt-3 shadow-lg md:hidden">
     <div class="mx-auto max-w-7xl">
       {links.map((link) => (
         <a
           href={link.href}
           aria-current={isActive(link.href) ? "page" : undefined}
-          class="flex items-center justify-between rounded-lg px-4 py-3.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 hover:text-slate-950 aria-[current=page]:bg-amber-50 aria-[current=page]:font-semibold aria-[current=page]:text-slate-950"
+          class="flex items-center justify-between rounded-lg px-4 py-3.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 aria-[current=page]:bg-amber-50 aria-[current=page]:font-semibold"
         >
           {link.label}
           <span class="text-slate-400">→</span>
         </a>
       ))}
-
-      <button
-        type="button"
-        class="open-contact-modal mt-2 block w-full rounded-lg px-4 py-3.5 text-left text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-      >
+      <button type="button" class="open-contact-modal mt-2 block w-full rounded-lg px-4 py-3.5 text-left text-sm font-medium text-slate-700 transition hover:bg-slate-50">
         Contact us →
       </button>
     </div>
@@ -115,19 +111,49 @@ const isActive = (href: string) =>
 <script>
   const btn = document.getElementById("menu-btn")!;
   const menu = document.getElementById("mobile-menu")!;
+  const searchBtn = document.getElementById("search-btn")!;
+  const panel = document.getElementById("search-panel")!;
 
-  const setOpen = (open: boolean) => {
+  const setMenu = (open: boolean) => {
     menu.classList.toggle("hidden", !open);
     btn.textContent = open ? "✕" : "☰";
     btn.setAttribute("aria-expanded", String(open));
-    btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+
+  const setSearch = (open: boolean) => {
+    panel.classList.toggle("hidden", !open);
+    searchBtn.setAttribute("aria-expanded", String(open));
+    if (open) panel.querySelector("input")?.focus();
   };
 
   btn.addEventListener("click", () => {
-    setOpen(menu.classList.contains("hidden"));
+    setSearch(false);
+    setMenu(menu.classList.contains("hidden"));
+  });
+
+  searchBtn.addEventListener("click", () => {
+    setMenu(false);
+    setSearch(panel.classList.contains("hidden"));
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setSearch(false);
   });
 
   menu.querySelectorAll("a, button").forEach((el) =>
-    el.addEventListener("click", () => setOpen(false))
+    el.addEventListener("click", () => setMenu(false))
   );
+</script>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", () => {
+    if (!window.PagefindUI) return;
+    ["#nav-search", "#home-search"].forEach((id) => {
+      if (document.querySelector(id)) {
+        new PagefindUI({ element: id, showImages: false });
+      }
+    });
+  });
 </script>
