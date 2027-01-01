@@ -17,10 +17,10 @@ export const powerBanks = [
         usbAOutput: "n/a",
         colors: ["White", "Black"],
         image: [
-            "/images/products/battery-pack-1.jpg",
-            "/images/products/battery-pack-2.jpg",
-            "/images/products/battery-pack-3.jpg"
-            ], // e.g. "/images/products/battery-pack.png"
+            "/images/products/battery-pack-1.webp",
+            "/images/products/battery-pack-2.webp",
+            "/images/products/battery-pack-3.webp"
+            ], // e.g. "/images/products/battery-pack.webp"
         price: 1499, // add selling price
         razorpayButtonId: "pl_UGAUMSew7NuY4L",
         warranty: "6 months",
@@ -39,7 +39,7 @@ export const powerBanks = [
         usbAOutput: "20W",
         colors: ["Black"],
         image: [
-            "/images/products/3in1-1.jpg"],
+            "/images/products/3in1-1.webp"],
         price: 1599,
         razorpayButtonId: "pl_UGAWmg3DbW8ZDk",
         warranty: "6 months",

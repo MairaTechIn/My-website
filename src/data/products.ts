@@ -3,7 +3,8 @@ export const products = [
     id: "standard-usb-c",
     series: "Standard Series",
     name: "USB-A to Type-C",
-    image: "/images/products/standard-usb-c.png",
+    image: "/images/products/standard-usb-c.webp",
+
     description: "Reliable charging and high-speed data transfer.",
     startingPrice: 25,
 
@@ -19,7 +20,8 @@ export const products = [
     id: "standard-micro-usb",
     series: "Standard Series",
     name: "USB-A to Micro USB",
-    image: "/images/products/standard-micro.png",
+    image: "/images/products/standard-micro.webp",
+
     description: "Reliable charging and high-speed data transfer.",
     startingPrice: 25,
 
@@ -35,7 +37,8 @@ export const products = [
     id: "coffee-usb-c",
     series: "Coffee Series",
     name: "USB-A to Type-C",
-    image: "/images/products/coffee-usb-c.png",
+    image: "/images/products/coffee-usb-c.webp",
+
     description: "Premium finish with dependable 4-core construction.",
     startingPrice: 52,
 
@@ -51,7 +54,8 @@ export const products = [
     id: "coffee-lightning",
     series: "Coffee Series",
     name: "USB-A to Lightning",
-    image: "/images/products/coffee-lightning.png",
+    image: "/images/products/coffee-lightning.webp",
+
     description: "Premium finish with dependable 4-core construction.",
     startingPrice: 52,
 

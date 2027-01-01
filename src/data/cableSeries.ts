@@ -8,7 +8,7 @@ export const cableSeries = [
 
     title: "Golf Premium Series",
 
-    heroImage: "/images/products/golfdesign.png",
+    heroImage: "/images/products/golfdesign.webp",
 
     description:
         "Premium golf design cables engineered for faster charging, reliable data transfer, and enhanced durability.",
@@ -38,9 +38,9 @@ export const cableSeries = [
         razorpayButtonId: "pl_UDoxppuPmuHvhk",
         buynow: "https://amzn.in/d/07sRbHmy",
         image: [
-            "/images/products/ctoc1.jpg",
-            "/images/products/ctoc2.jpg",
-            "/images/products/ctoc3.jpg"
+            "/images/products/ctoc1.webp",
+            "/images/products/ctoc2.webp",
+            "/images/products/ctoc3.webp"
         ],       
         price: 299
     },
@@ -65,9 +65,9 @@ export const cableSeries = [
         razorpayButtonId: "pl_UDptbe3cM0F0bc",
         buynow: "https://amzn.in/d/0feQKFu5",
         image: [
-            "/images/products/ctoiphone1.jpg",
-            "/images/products/ctoiphone2.jpg",
-            "/images/products/ctoiphone3.jpg"
+            "/images/products/ctoiphone1.webp",
+            "/images/products/ctoiphone2.webp",
+            "/images/products/ctoiphone3.webp"
         ],
         price: 299
     }
@@ -144,7 +144,7 @@ export const cableSeries = [
 
     title: "Golf Series",
 
-    heroImage: "/images/products/golfdesign.png",
+    heroImage: "/images/products/golfdesign.webp",
 
     description:
         "Premium golf design cables engineered for faster charging, reliable data transfer, and enhanced durability.",
@@ -177,9 +177,9 @@ export const cableSeries = [
         razorpayButtonId: "pl_UDpzKVXDUc7MEe",
         buynow: "https://amzn.in/d/08AckXDr",
         image: [
-            "/images/products/usbtoc1.jpg",
-            "/images/products/usbtoc2.jpg",
-            "/images/products/usbtoc3.jpg"
+            "/images/products/usbtoc1.webp",
+            "/images/products/usbtoc2.webp",
+            "/images/products/usbtoc3.webp"
         ],       
     
     },
@@ -206,9 +206,9 @@ export const cableSeries = [
         razorpayButtonId: "pl_UDq10yJP9dJYhP",
         buynow: "https://amzn.in/d/0f1deeU3",
         image: [
-            "/images/products/usbtoiphone1.jpg",
-            "/images/products/usbtoiphone2.jpg",
-            "/images/products/usbtoiphone3.jpg"
+            "/images/products/usbtoiphone1.webp",
+            "/images/products/usbtoiphone2.webp",
+            "/images/products/usbtoiphone3.webp"
         ],
         
     }
@@ -286,7 +286,7 @@ export const cableSeries = [
 
     title: "plain Series",
 
-    heroImage: "/images/products/coffeedesign.png",
+    heroImage: "/images/products/coffeedesign.webp",
 
     description:
         "Reliable charging and data transfer cables for everyday use.",
@@ -313,8 +313,8 @@ export const cableSeries = [
                 }
             ],
         image: [
-            "/images/products/usbtocwhiteplain.png",
-            "/images/products/packaging.png"
+            "/images/products/usbtocwhiteplain.webp",
+            "/images/products/packaging.webp"
         ],       
         price: 199,
         razorpayButtonId: "pl_UJ0sHlWcJZVfnO",
@@ -338,8 +338,8 @@ export const cableSeries = [
                 }
             ],
         image: [
-            "/images/products/usbtocredplain.png",
-            "/images/products/packaging.png"
+            "/images/products/usbtocredplain.webp",
+            "/images/products/packaging.webp"
         ],       
         price: 199,
         razorpayButtonId: "pl_UJ0wlAZ3YlZKXR",
@@ -363,8 +363,8 @@ export const cableSeries = [
                 }
             ],
         image: [
-            "/images/products/usbtocblackplain.png",
-            "/images/products/packaging.png"
+            "/images/products/usbtocblackplain.webp",
+            "/images/products/packaging.webp"
         ],       
         price: 199,
         razorpayButtonId: "pl_UJ0zbHpRXw763p",
@@ -388,7 +388,7 @@ export const cableSeries = [
             }
         ],
         image: [
-            "/images/products/standardmicrousb.jpeg", 
+            "/images/products/standardmicrousb.webp", 
             
         ],
         razorpayButtonId: "pl_UJ1Ah6WzNeDAqz",
@@ -460,7 +460,7 @@ export const cableSeries = [
 
     title: "standard Series",
 
-    heroImage: "/images/products/coffeedesign.png",
+    heroImage: "/images/products/coffeedesign.webp",
 
     description:
     "Premium plain design cables engineered for faster charging, reliable data transfer, and enhanced durability. Multiple color options available.",
@@ -490,9 +490,9 @@ export const cableSeries = [
             }
         ],
     image: [
-        "/images/products/coffeeplainusbtoc.png",
-        "/images/products/whiteplainusbtoc.png",
-        "/images/products/redplainusbtoc.png"
+        "/images/products/coffeeplainusbtoc.webp",
+        "/images/products/whiteplainusbtoc.webp",
+        "/images/products/redplainusbtoc.webp"
     ],       
     price: 44
     },
@@ -518,9 +518,9 @@ export const cableSeries = [
             }
         ],
         image: [
-            "/images/products/coffeeplainusbtoip.png",
-            "/images/products/whiteplainusbtoip.png",
-            "/images/products/redplainusbtoip.png"
+            "/images/products/coffeeplainusbtoip.webp",
+            "/images/products/whiteplainusbtoip.webp",
+            "/images/products/redplainusbtoip.webp"
         ],
         price: 44
     }
