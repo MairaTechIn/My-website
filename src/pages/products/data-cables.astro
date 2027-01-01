@@ -8,7 +8,7 @@ import WarrantySummary from "../../components/WarrantySummary.astro";
 
 const catalogueUrl = "/downloads/oem-data-cables.pdf";
 
-const visibleSeries = ["golf-series", "golf-premium"];
+const visibleSeries = ["golf-series", "golf-premium", "plain-series"];
 
 const cables = cableSeries
   .filter((series) => visibleSeries.includes(series.slug))
@@ -91,8 +91,10 @@ const cables = cableSeries
             {[
               ["Length", item.lengths.join(", ")],
               ["Current", [item.current].flat(2).join("")],
+              ["Data Transfer", "dataTransferSpeed" in item ? item.dataTransferSpeed : ""],
               ["Colours", item.colors.map((c) => c.name).join(", ")],
               ["Material", item.material],
+              ["Design", "design" in item ? item.design : ""],
               ["Warranty", item.warranty],
               ["SKU", "sku" in item ? item.sku : ""],
             ]
